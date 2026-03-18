@@ -1,0 +1,77 @@
+{
+  "universities": [
+    { "id": "unima",  "name": "University of Malawi",                                       "short": "UNIMA"  },
+    { "id": "mzuni",  "name": "Mzuzu University",                                           "short": "MZUNI"  },
+    { "id": "luanar", "name": "Lilongwe University of Agriculture and Natural Resources",   "short": "LUANAR" },
+    { "id": "must",   "name": "Malawi University of Science and Technology",                "short": "MUST"   },
+    { "id": "cunima", "name": "Catholic University of Malawi",                              "short": "CUNIMA" },
+    { "id": "unilia", "name": "University of Livingstonia",                                 "short": "UNILIA" }
+  ],
+  "paychangu_links": {
+    "union":   { "url": "https://pay.paychangu.com/SC-xaBFUJ", "label": "Union Fee",   "description": "Student Union & Activities Fee" },
+    "tuition": { "url": "https://pay.paychangu.com/SC-ItNQk6", "label": "Tuition Fee", "description": "Academic Tuition & Semester Fees" },
+    "library": { "url": "https://pay.paychangu.com/SC-gcgx5f", "label": "Library Fee", "description": "Library & Resource Access Fee" }
+  },
+  "invoices": [
+    {
+      "id": "INV-2025-001234", "reg": "CS/21/034",  "uni": "unima",
+      "studentName": "Chisomo Banda",   "desc": "2024/25 AY – Semester 1",
+      "programme": "BSc Computer Science", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 320000, "Accommodation": 85000, "Medical": 15000, "Library": 5000, "Union & Sports": 8000, "Examination": 12000 },
+      "total": 445000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-002567", "reg": "LAW/20/011", "uni": "unima",
+      "studentName": "Thandeka Phiri",  "desc": "2024/25 AY – Semester 1",
+      "programme": "Bachelor of Laws (LLB)", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 380000, "Accommodation": 90000, "Medical": 15000, "Library": 5000, "Union & Sports": 8000, "Examination": 12000 },
+      "total": 510000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-003890", "reg": "MED/22/007", "uni": "must",
+      "studentName": "Kondwani Mwale", "desc": "2024/25 AY – Semester 1",
+      "programme": "MBChB Medicine & Surgery", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 550000, "Accommodation": 95000, "Medical": 20000, "Library": 8000, "Union & Sports": 10000, "Examination": 17000 },
+      "total": 700000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-004123", "reg": "AGR/23/045", "uni": "luanar",
+      "studentName": "Mercy Chirwa",   "desc": "2024/25 AY – Semester 1",
+      "programme": "Bachelor of Agriculture", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 290000, "Accommodation": 75000, "Medical": 12000, "Library": 5000, "Union & Sports": 6000, "Examination": 10000 },
+      "total": 398000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-005678", "reg": "NUR/21/019", "uni": "mzuni",
+      "studentName": "Grace Tembo",    "desc": "2024/25 AY – Semester 2",
+      "programme": "BSc Nursing", "ay": "2024/2025", "sem": "Semester 2",
+      "fees": { "Tuition": 300000, "Accommodation": 80000, "Medical": 15000, "Library": 5000, "Union & Sports": 8000, "Examination": 12000 },
+      "total": 420000, "due": "2026-02-28"
+    },
+    {
+      "id": "INV-2025-006789", "reg": "ENG/22/028", "uni": "cunima",
+      "studentName": "Patrick Nkhoma", "desc": "2024/25 AY – Semester 1",
+      "programme": "BEng Civil Engineering", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 410000, "Accommodation": 88000, "Medical": 15000, "Library": 6000, "Union & Sports": 8000, "Examination": 13000 },
+      "total": 540000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-007890", "reg": "EDU/20/056", "uni": "unilia",
+      "studentName": "Stella Gondwe",  "desc": "2024/25 AY – Semester 1",
+      "programme": "BEd Primary Education", "ay": "2024/2025", "sem": "Semester 1",
+      "fees": { "Tuition": 250000, "Accommodation": 65000, "Medical": 10000, "Library": 4000, "Union & Sports": 6000, "Examination": 9000 },
+      "total": 344000, "due": "2025-09-30"
+    },
+    {
+      "id": "INV-2025-008901", "reg": "BUS/21/088", "uni": "unima",
+      "studentName": "Dalitso Kapito", "desc": "2024/25 AY – Semester 2",
+      "programme": "BSc Business Administration", "ay": "2024/2025", "sem": "Semester 2",
+      "fees": { "Tuition": 310000, "Accommodation": 82000, "Medical": 14000, "Library": 5000, "Union & Sports": 7000, "Examination": 11000 },
+      "total": 429000, "due": "2026-02-28"
+    }
+  ],
+  "demo_accounts": {
+    "student": { "email": "chisomo@student.mw",  "password": "demo123"  },
+    "admin":   { "email": "admin@unipay.mw",      "password": "admin123" }
+  }
+}
